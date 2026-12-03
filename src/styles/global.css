@@ -104,7 +104,8 @@ a:hover {
 }
 
 .btn:hover {
-  background: var(--cor-primaria);
+  background: #c1c1c9;
+  color: var(--cor-texto-invertido);
   box-shadow: 0 0 12px rgba(180, 0, 255, 0.4);
   text-decoration: none;
 }

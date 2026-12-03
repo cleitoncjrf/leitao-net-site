@@ -43,13 +43,13 @@ import { empresa } from '../data/empresa.js';
                 <Cartao>
                     <h2>Canais Digitais</h2>
                     <p>
-                        <strong>E-mail:</strong>
+                        <strong>E-mail: </strong>
                         <a href={`mailto:${empresa.contato.email}`}>
                             {empresa.contato.email}
                         </a>
                     </p>
                     <p>
-                        <strong>Telefone:</strong>
+                        <strong>Telefone: </strong>
                         {empresa.contato.telefone}
                     </p>
                 </Cartao>
@@ -63,9 +63,10 @@ import { empresa } from '../data/empresa.js';
     .imagem-fachada {
         width: 100%;
         margin-bottom: 2.5rem;
-        border-radius: 16px;
+        border-radius: var(--borda-raio);
         overflow: hidden;
         box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        border: 1px solid var(--cor-borda);
     }
 
     .imagem-fachada img {
